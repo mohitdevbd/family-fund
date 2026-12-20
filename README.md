@@ -4,6 +4,21 @@
 
 A Bangla dashboard for exploring family contributions, member balances and payment history.
 
+[**Live preview ↗**](https://mohitdevbd.github.io/mohitdevbd/family-fund/) &nbsp; · &nbsp; [**Case study**](https://mohitdevbd.github.io/mohitdevbd/family-fund/case/) &nbsp; · &nbsp; [All projects](https://mohitdevbd.github.io/mohitdevbd/)
+
+[![Family Fund — desktop and mobile screenshots](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/family-fund.jpg)](https://mohitdevbd.github.io/mohitdevbd/family-fund/)
+
+## Case study · Making contributions readable in Bangla
+
+**The challenge**  
+A family fund organizer needs the whole group’s balances, while each member typically wants to understand their own payment history.
+
+**Design decisions**  
+I arranged the Bangla interface around an administrator overview and a focused member dashboard. Individual payment entries give context to each balance.
+
+**What you can verify**  
+Use the sample administrator to inspect a member card, then open the member view. Compare the group figures with the individual history using only the fictional records.
+
 ## Trace a contribution
 
 1. Choose the administrator profile with `01000000000` to see the fund overview.
