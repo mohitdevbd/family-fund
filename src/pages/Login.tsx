@@ -23,16 +23,16 @@ const Login = () => {
 
     // Simulate login - in real app, this would verify against database
     setTimeout(() => {
-      // Admin check (demo: admin mobile)
+      // Admin check (sample: admin mobile)
       if (mobile === '01000000000') {
-        localStorage.setItem('portfolio-demo:'+'userRole', 'admin');
-        localStorage.setItem('portfolio-demo:'+'userMobile', mobile);
+        localStorage.setItem('portfolio-sample:'+'userRole', 'admin');
+        localStorage.setItem('portfolio-sample:'+'userMobile', mobile);
         toast.success('এডমিন হিসেবে লগইন সফল');
         navigate('/admin');
       } else {
         // Member login
-        localStorage.setItem('portfolio-demo:'+'userRole', 'member');
-        localStorage.setItem('portfolio-demo:'+'userMobile', mobile);
+        localStorage.setItem('portfolio-sample:'+'userRole', 'member');
+        localStorage.setItem('portfolio-sample:'+'userMobile', mobile);
         toast.success('লগইন সফল');
         navigate('/member');
       }
@@ -96,7 +96,7 @@ const Login = () => {
             <div className="mt-6 p-4 bg-muted rounded-lg">
               <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
                 <Shield className="w-4 h-4" />
-                ডেমো অ্যাকাউন্ট
+                নমুনা অ্যাকাউন্ট
               </div>
               <p className="text-xs text-muted-foreground">
                 <strong>এডমিন:</strong> 01000000000<br/>

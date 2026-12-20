@@ -17,7 +17,7 @@ const AdminDashboard = () => {
   const [searchQuery, setSearchQuery] = useState('');
 
   useEffect(() => {
-    const role = localStorage.getItem('portfolio-demo:'+'userRole');
+    const role = localStorage.getItem('portfolio-sample:'+'userRole');
     if (role !== 'admin') {
       navigate('/');
     }
@@ -45,8 +45,8 @@ const AdminDashboard = () => {
   };
 
   const handleLogout = () => {
-    localStorage.removeItem('portfolio-demo:'+'userRole');
-    localStorage.removeItem('portfolio-demo:'+'userMobile');
+    localStorage.removeItem('portfolio-sample:'+'userRole');
+    localStorage.removeItem('portfolio-sample:'+'userMobile');
     toast.success('লগআউট সফল');
     navigate('/');
   };

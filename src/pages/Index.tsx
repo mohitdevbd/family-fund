@@ -7,7 +7,7 @@ const Index = () => {
 
   useEffect(() => {
     // Check if already logged in
-    const role = localStorage.getItem('portfolio-demo:'+'userRole');
+    const role = localStorage.getItem('portfolio-sample:'+'userRole');
     if (role === 'admin') {
       navigate('/admin');
     } else if (role === 'member') {

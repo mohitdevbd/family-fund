@@ -13,23 +13,23 @@ const MemberDashboard = () => {
   const [payments, setPayments] = useState<Payment[]>([]);
 
   useEffect(() => {
-    const role = localStorage.getItem('portfolio-demo:'+'userRole');
-    const mobile = localStorage.getItem('portfolio-demo:'+'userMobile');
+    const role = localStorage.getItem('portfolio-sample:'+'userRole');
+    const mobile = localStorage.getItem('portfolio-sample:'+'userMobile');
     
     if (role !== 'member') {
       navigate('/');
       return;
     }
 
-    // Find member by mobile (demo data)
+    // Find member by mobile (sample data)
     const foundMember = mockMembers.find(m => m.mobile === mobile) || mockMembers[0];
     setMember(foundMember);
     setPayments(mockPayments.filter(p => p.memberId === foundMember.id));
   }, [navigate]);
 
   const handleLogout = () => {
-    localStorage.removeItem('portfolio-demo:'+'userRole');
-    localStorage.removeItem('portfolio-demo:'+'userMobile');
+    localStorage.removeItem('portfolio-sample:'+'userRole');
+    localStorage.removeItem('portfolio-sample:'+'userMobile');
     navigate('/');
   };
 

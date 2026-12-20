@@ -3,7 +3,7 @@ import { Member, Payment } from '@/types';
 export const mockMembers: Member[] = [
   {
     id: '1',
-    name: 'Demo Member 1',
+    name: 'Sample Member 1',
     mobile: '01000005678',
     monthlyAmount: 1000,
     startDate: '2024-01-01',
@@ -13,7 +13,7 @@ export const mockMembers: Member[] = [
   },
   {
     id: '2',
-    name: 'Demo Member 2',
+    name: 'Sample Member 2',
     mobile: '01000005678',
     monthlyAmount: 1500,
     startDate: '2024-02-01',
@@ -23,7 +23,7 @@ export const mockMembers: Member[] = [
   },
   {
     id: '3',
-    name: 'Demo Member 3',
+    name: 'Sample Member 3',
     mobile: '01000005678',
     monthlyAmount: 2000,
     startDate: '2024-01-15',
@@ -33,7 +33,7 @@ export const mockMembers: Member[] = [
   },
   {
     id: '4',
-    name: 'Demo Member 4',
+    name: 'Sample Member 4',
     mobile: '01000005678',
     monthlyAmount: 1000,
     startDate: '2024-03-01',
@@ -43,7 +43,7 @@ export const mockMembers: Member[] = [
   },
   {
     id: '5',
-    name: 'Demo Member 5',
+    name: 'Sample Member 5',
     mobile: '01000005678',
     monthlyAmount: 1500,
     startDate: '2024-01-01',
